@@ -11,7 +11,7 @@ Displays customer quotes in a slider over a background image, with optional logo
 
 ### Section Settings
 
-![Testimonials](../.gitbook/assets/testimonials.png)
+![Testimonials](../.gitbook/assets/Testimonials.png)
 
 | Setting            | Description                                                                                                                                                                    |
 | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
